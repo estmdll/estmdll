@@ -12,7 +12,7 @@
 
 I used to work as an *infographiste* (graphic designer). I also did 3D modelling & made small games in **Unity** & **Unreal Engine**.
 
-These days I write code for the desktop & the web. I’ve spent a lot of time figuring out how **Windows** & **macOS** work, especially what keeps running after I quit a game.
+I build desktop & web apps. I’ve spent a lot of time learning how **Windows** & **macOS** work.
 
 <!-- Choose the shop size by the space left beside the GitHub sidebar. Each size has a still for reduced motion. -->
 <p>
@@ -42,9 +42,21 @@ I built **[berryclean](https://github.com/estmdll/berryclean)** for Windows&nbsp
 As for why it’s free, I wouldn’t want to pay a subscription to clean up my PC. I don’t see why you should either.
 
 <details>
+<summary><strong>What can I do with berryclean?</strong></summary>
+<ul>
+  <li><strong>Find large files.</strong> See what’s taking up space on your drives &amp; spot duplicates.</li>
+  <li><strong>Clean up files.</strong> Preview temporary files, browser caches &amp; Windows logs with Dry run.</li>
+  <li><strong>Uninstall apps.</strong> Remove desktop or Microsoft Store apps, then review what they left behind.</li>
+  <li><strong>Manage startup.</strong> Choose what opens when you sign in &amp; check scheduled tasks.</li>
+  <li><strong>Tweak Windows.</strong> Adjust privacy settings, manage services &amp; edit your right-click menu.</li>
+  <li><strong>Game boost.</strong> Lower the priority of background apps while you play &amp; leave voice chat alone.</li>
+  <li><strong>PC health.</strong> Check your drives, battery &amp; recent Windows startup events.</li>
+</ul>
+</details>
+
+<details>
 <summary>See the app &amp; how I built it</summary>
 <p>I turned the checklist into a boba shop receipt. Pick a task &amp; the little cashier writes it down.</p>
-<p>You can also change privacy settings, manage Windows services &amp; lower the priority of background apps while you play.</p>
 <p>I wrote the interface in HTML, CSS &amp; JavaScript. <strong>Tauri</strong> connects it to the <strong>Rust</strong> code that talks to Windows.</p>
 <p><img src="./assets/berryclean-demo.webp" width="100%" alt="The public berryclean preview with Brown Sugar on the left &amp; Milk Tea on the right. The boba counter prints a receipt for the selected tasks."></p>
 </details>
