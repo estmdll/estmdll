@@ -24,7 +24,7 @@ I’ve spent a lot of time learning how **Windows** & **macOS** work. I write co
     <source media="(max-width: 695px), (min-width: 768px) and (max-width: 983px), (min-width: 1012px) and (max-width: 1047px)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/keyboard-563.png">
     <source media="(max-width: 1144px)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/keyboard-650.png">
     <source media="(max-width: 1211px)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/keyboard-746.png">
-    <img src="./assets/keyboard-846.png" width="100%" alt="Desktop: C#, C++, Rust, Python, PowerShell. Web: HTML, CSS, JavaScript, TypeScript, PHP. Tools: Windows, macOS, Tauri, Unity, Unreal Engine.">
+    <img src="./assets/keyboard-846.png" width="100%" alt="Desktop: C#, C++, Rust, Python, Java. Web: HTML, CSS, JavaScript, TypeScript, PHP. Tools: Windows, macOS, Tauri, Unity, Unreal Engine.">
   </picture>
 </p>
 
