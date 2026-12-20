@@ -10,9 +10,46 @@
 
 # Allo, I’m Est <picture><img src="./assets/bunny.png" width="39" alt=""></picture>
 
-I used to make small games in **Unity** & **Unreal Engine**. These days I’m just as curious about what keeps running after I quit one.
+I used to work as an *infographiste* (graphic designer). I also did 3D modelling & made small games in **Unity** & **Unreal Engine**.
 
-I’ve spent a lot of time learning how **Windows** & **macOS** work. I write code for the desktop & the web.
+These days I write code for the desktop & the web. I’ve spent a lot of time figuring out how **Windows** & **macOS** work, especially what keeps running after I quit a game.
+
+<!-- Choose the shop size by the space left beside the GitHub sidebar. Each size has a still for reduced motion. -->
+<p>
+  <picture>
+    <source media="(max-width: 519px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 807px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-dusk-phone.png">
+    <source media="(max-width: 519px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 807px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-day-phone.png">
+    <source media="(max-width: 519px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 807px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-dusk-phone.webp">
+    <source media="(max-width: 519px) and (prefers-color-scheme: light), (min-width: 768px) and (max-width: 807px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-day-phone.webp">
+    <source media="(max-width: 734px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 1086px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-dusk-compact.png">
+    <source media="(max-width: 734px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 1086px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-day-compact.png">
+    <source media="(max-width: 734px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 1086px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-dusk-compact.webp">
+    <source media="(max-width: 734px) and (prefers-color-scheme: light), (min-width: 768px) and (max-width: 1086px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-day-compact.webp">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-dusk-wide.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-day-wide.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-dusk-wide.webp">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/estmdll/estmdll/main/assets/shop-day-wide.webp">
+    <img align="right" src="./assets/shop-dusk-wide.webp" alt="The bunny from my game visits the berryclean boba shop. Bobatea writes a receipt at the counter.">
+  </picture>
+</p>
+
+## What I’m building <picture><img src="./assets/cup.png" width="16" alt=""></picture>
+
+If I uninstall a game to make room for another one, I still want my saves. Technically, those are “leftovers” too.
+
+I built **[berryclean](https://github.com/estmdll/berryclean)** for Windows&nbsp;10&nbsp;&amp;&nbsp;11 so I could look through what an app left behind & decide for myself what to keep. **Dry run** shows me exactly which files **Clean** would delete.
+
+As for why it’s free, I wouldn’t want to pay a subscription to clean up my PC. I don’t see why you should either.
+
+<details>
+<summary>See the app &amp; how I built it</summary>
+<p>I turned the checklist into a boba shop receipt. Pick a task &amp; the little cashier writes it down.</p>
+<p>You can also change privacy settings, manage Windows services &amp; lower the priority of background apps while you play.</p>
+<p>I wrote the interface in HTML, CSS &amp; JavaScript. <strong>Tauri</strong> connects it to the <strong>Rust</strong> code that talks to Windows.</p>
+<p><img src="./assets/berryclean-demo.webp" width="100%" alt="The public berryclean preview with Brown Sugar on the left &amp; Milk Tea on the right. The boba counter prints a receipt for the selected tasks."></p>
+</details>
+
+<br clear="both">
 
 <!-- The profile sidebar appears at 768px & widens at 1012px. Use compact keycaps when it takes up space. -->
 <p>
@@ -27,17 +64,5 @@ I’ve spent a lot of time learning how **Windows** & **macOS** work. I write co
     <img src="./assets/keyboard-846.png" width="100%" alt="Desktop: C#, C++, Rust, Python, Java. Web: HTML, CSS, JavaScript, TypeScript, PHP. Tools: Windows, macOS, Tauri, Unity, Unreal Engine.">
   </picture>
 </p>
-
-## What I’m building <picture><img src="./assets/cup.png" width="16" alt=""></picture>
-
-**[berryclean](https://github.com/estmdll/berryclean)** is my toolkit for Windows 10 & 11. I built it so I could see exactly what I was deleting *before* I hit Clean.
-
-I use **Tauri** to connect the HTML, CSS & JavaScript interface to the **Rust** code that talks to Windows.
-
-<details>
-<summary>Take a look inside berryclean</summary>
-<p>You can review files, uninstall apps, pick what starts with Windows &amp; lower the priority of background tasks while you play.</p>
-<p><img src="./assets/berryclean-demo.webp" width="100%" alt="The public berryclean preview with Brown Sugar on the left &amp; Milk Tea on the right. The boba counter prints a receipt for the selected tasks."></p>
-</details>
 
 <!-- Technology marks on the keyboard: Devicon (https://github.com/devicons/devicon). See assets/LICENSE-devicon.txt. -->
