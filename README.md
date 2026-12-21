@@ -45,10 +45,10 @@ It’s free because I don’t think cleaning up your own PC should need a subscr
 
 <details>
 <summary>See the app &amp; how I built it</summary>
-<p><em>A preview of the café interface I’m working on for 0.5.1. The current download is 0.1.5.</em></p>
+<p><em>Here’s an early look at the café layout I shipped in berryclean 0.5.1.</em></p>
 <p>I turned the checklist into a boba shop receipt. Pick a task &amp; the little cashier writes it down.</p>
 <p>I wrote the interface in HTML, CSS &amp; JavaScript. <strong>Tauri</strong> connects it to the <strong>Rust</strong> code that talks to Windows.</p>
-<p><img src="./assets/berryclean-demo.webp" width="100%" alt="The berryclean 0.5.1 preview with Brown Sugar on the left &amp; Milk Tea on the right. The boba counter prints a receipt for the selected tasks."></p>
+<p><img src="./assets/berryclean-demo.webp" width="100%" alt="An early berryclean preview with Brown Sugar on the left &amp; Milk Tea on the right. The boba counter prints a receipt for the selected tasks."></p>
 </details>
 
 <br clear="both">
